@@ -16,13 +16,27 @@ I've contributed fixes and tests to projects including **Apptainer**, **Podman**
 Open to collaborating on Linux tooling, infrastructure automation, and cloud-native projects.
 
 
+
 ## Linux Kernel Contributions 🐧
+
+### ZRAM — Memory Management
 
 While exploring ZRAM to optimize memory for running AI models locally, I came across a bug in its debugfs `block_state` interface.
 
 I fixed the issue where small reads incorrectly returned EOF by switching to `seq_file`.
 
 🔗 [zram: fix short reads from block_state](https://github.com/torvalds/linux/commit/372012202260db088b489ed00059c4571a602552)
+
+**Available in:** Linux 7.4 (mainline), 7.3.6 (stable), and 6.18.66 (LTS).
+
+### Raydium — Input Subsystem
+
+Fixed report parameter validation in the Raydium I2C touchscreen driver to prevent integer underflow, division by zero, and out-of-bounds reads.
+
+🔗 [Input: raydium_i2c_ts - validate report parameters](https://github.com/kernelorg-mirror/linux_kernel_git_next_linux-next/commit/47d15cbc6b0d602f237108e415f15e57640fb7c7)
+
+**Status:** Accepted into `for-linus` and integrated into `linux-next`.
+
 
 <p><strong>A little more about me</strong></p>
 
