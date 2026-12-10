@@ -27,7 +27,7 @@ I fixed the issue where small reads incorrectly returned EOF by switching to `se
 
 🔗 [zram: fix short reads from block_state](https://github.com/torvalds/linux/commit/372012202260db088b489ed00059c4571a602552)
 
-**Available in:** Linux 7.4 (mainline), 7.3.6 (stable), and 6.18.66 (LTS).
+**Available in:** Linux 7.4 (mainline), 7.3.6 (stable), and all currently supported LTS branches (6.1, 6.6, 6.12, 6.18).
 
 ### Raydium — Input Subsystem
 
