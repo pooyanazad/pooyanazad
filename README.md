@@ -33,9 +33,9 @@ I fixed the issue where small reads incorrectly returned EOF by switching to `se
 
 Fixed report parameter validation in the Raydium I2C touchscreen driver to prevent integer underflow, division by zero, and out-of-bounds reads.
 
-🔗 [Input: raydium_i2c_ts - validate report parameters](https://github.com/kernelorg-mirror/linux_kernel_git_next_linux-next/commit/47d15cbc6b0d602f237108e415f15e57640fb7c7)
+🔗 [Input: raydium_i2c_ts - validate report parameters](https://github.com/torvalds/linux/commit/47d15cbc6b0d602f237108e415f15e57640fb7c7)
 
-**Status:** Accepted into `for-linus` and integrated into `linux-next`.
+**Available in:** Linux 7.4 (mainline).
 
 
 <p><strong>A little more about me</strong></p>
