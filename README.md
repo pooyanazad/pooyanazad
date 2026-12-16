@@ -1,4 +1,3 @@
-
 # Hi, I'm Pooyan
 
 Senior DevOps Engineer at Aptiv · Gothenburg, Sweden
@@ -7,9 +6,9 @@ Senior DevOps Engineer at Aptiv · Gothenburg, Sweden
 
 ## What I build
 
-- **[ansible-power](https://github.com/pooyanazad/ansible-power)**: A lightweight web UI for Ansible playbooks.
-- **[yamlguard](https://github.com/pooyanazad/yamlguard)**: YAML validation with optional security checks.
-- **[kube-saver](https://github.com/pooyanazad/kube-saver)**: Kubernetes cost and resource insights.
+- **[ansible-power](https://github.com/pooyanazad/ansible-power)**: A self-hosted web UI for running Ansible playbooks.
+- **[yamlguard](https://github.com/pooyanazad/yamlguard)**: YAML validation and security scanning for CI/CD pipelines.
+- **[kube-saver](https://github.com/pooyanazad/kube-saver)**: Kubernetes cost estimation and resource right-sizing.
 
 ## Linux Kernel Contributions 🐧
 
@@ -21,7 +20,7 @@ I fixed the issue where small reads incorrectly returned EOF by switching to `se
 
 🔗 [zram: fix short reads from block_state](https://github.com/torvalds/linux/commit/372012202260db088b489ed00059c4571a602552)
 
-**Available in:** Linux 7.4 (mainline, RC), 7.3.6 (stable), and all currently supported LTS branches (6.1, 6.6, 6.12, 6.18).
+Merged into mainline Linux and backported to stable and LTS kernels.
 
 ### Raydium - Input Subsystem
 
@@ -29,13 +28,11 @@ Fixed report parameter validation in the Raydium I2C touchscreen driver to preve
 
 🔗 [Input: raydium_i2c_ts - validate report parameters](https://github.com/torvalds/linux/commit/47d15cbc6b0d602f237108e415f15e57640fb7c7)
 
-**Available in:** Linux 7.4 (mainline, RC), with backports under stable review for 7.3 (stable) and 6.6, 6.12, 6.18 (LTS).
-
-**6.1.y:** Manually backported and submitted for stable review.
+Merged into mainline Linux. I also submitted a manual backport for Linux 6.1.
 
 ## Open Source Contributions
 
-I also contribute to projects like **[Apptainer](https://github.com/apptainer/apptainer/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[NGINX Agent](https://github.com/nginx/agent/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, and **[psutil](https://github.com/giampaolo/psutil/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**.
+I contribute upstream fixes, features, and tests to **[Apptainer](https://github.com/apptainer/apptainer/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[NGINX Agent](https://github.com/nginx/agent/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, and **[psutil](https://github.com/giampaolo/psutil/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**.
 
 <p><strong>A little more about me</strong></p>
 
