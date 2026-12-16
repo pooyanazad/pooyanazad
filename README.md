@@ -1,4 +1,3 @@
-
 # Hi, I'm Pooyan
 
 Senior DevOps Engineer at Aptiv · Gothenburg, Sweden
@@ -7,9 +6,9 @@ Senior DevOps Engineer at Aptiv · Gothenburg, Sweden
 
 ## What I build
 
-- **[ansible-power](https://github.com/pooyanazad/ansible-power)**: A lightweight web UI for Ansible playbooks.
-- **[yamlguard](https://github.com/pooyanazad/yamlguard)**: YAML validation with optional security checks.
-- **[kube-saver](https://github.com/pooyanazad/kube-saver)**: Kubernetes cost and resource insights.
+- **[ansible-power](https://github.com/pooyanazad/ansible-power)**: A self-hosted web UI for running Ansible playbooks.
+- **[yamlguard](https://github.com/pooyanazad/yamlguard)**: YAML validation and security scanning for CI/CD pipelines.
+- **[kube-saver](https://github.com/pooyanazad/kube-saver)**: Kubernetes cost estimation and resource right-sizing.
 
 ## Linux Kernel Contributions 🐧
 
@@ -33,7 +32,7 @@ Merged into mainline Linux. I also submitted a manual backport for Linux 6.1.
 
 ## Open Source Contributions
 
-I also contribute to projects like **[Apptainer](https://github.com/apptainer/apptainer/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[NGINX Agent](https://github.com/nginx/agent/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, and **[psutil](https://github.com/giampaolo/psutil/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**.
+I contribute upstream fixes, features, and tests to **[Apptainer](https://github.com/apptainer/apptainer/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[NGINX Agent](https://github.com/nginx/agent/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, and **[psutil](https://github.com/giampaolo/psutil/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**.
 
 <p><strong>A little more about me</strong></p>
 
