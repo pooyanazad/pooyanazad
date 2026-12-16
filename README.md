@@ -35,10 +35,7 @@ Fixed report parameter validation in the Raydium I2C touchscreen driver to preve
 
 ## Open Source Contributions
 
-- **[Apptainer](https://github.com/apptainer/apptainer/pull/3949)**: Added configuration drop-in support.
-- **[Podman](https://github.com/podman-container-tools/podman/pull/29842)**: Fixed volume subpath handling in `podman cp`.
-- **[NGINX Agent](https://github.com/nginx/agent/pull/1938)**: Fixed concurrent configuration update handling.
-- **[psutil](https://github.com/giampaolo/psutil/pull/3008)**: Improved Linux user enumeration tests.
+I also contribute to projects like **[Apptainer](https://github.com/apptainer/apptainer/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, **[NGINX Agent](https://github.com/nginx/agent/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**, and **[psutil](https://github.com/giampaolo/psutil/pulls?q=is%3Apr+is%3Amerged+author%3Apooyanazad)**.
 
 <p><strong>A little more about me</strong></p>
 
